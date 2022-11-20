@@ -1,1 +1,3 @@
-Welcome to the Tiny Hub wiki!
+### Welcome to the Tiny Hub wiki!
+
+[API Documentation](https://github.com/ricalope/AirBnB/wiki/API-Documentation)
